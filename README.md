@@ -21,11 +21,12 @@ O percurso completo (notas de estudo, diário de sessões, scripts e artefactos 
 portfolio/
   fase-0-ai-tools/              — Claude Code, AI Operating System, automação com IA
   fase-1-devsecops-foundations/ — Linux, Redes, Python, AWS, Segurança base (2026–2027)
-    linux-rhcsa/                — RHCSA EX200
-    redes-ccna/                 — CCNA 200-301
-    seguranca-nse/              — Fortinet NSE 1+2+3
-    python/                     — Python para automação
-    aws-ccp/                    — AWS Cloud Practitioner
+    01_linux-rhcsa/              — RHCSA EX200
+    02_redes-ccna/               — CCNA 200-301
+    03_python/                   — Python para automação
+    04_aws-ccp/                  — AWS Cloud Practitioner
+    05_github-foundations/       — GitHub Foundations GH-900
+    06_seguranca-nse/            — Fortinet NSE 1+2+3
   fase-2-devsecops-fundamentals/ — Docker, Kubernetes, Terraform, Ansible (2027)
   fase-3-devsecops-core/         — OpenShift, Vault, OWASP, Observabilidade (2027–2028)
   fase-4-devsecops-pro-security/ — AWS Pro/Security, CKS, OpenShift ACS (2028)
