@@ -19,17 +19,15 @@ O percurso completo (notas de estudo, diário de sessões, scripts e artefactos 
 
 ```
 portfolio/
-  fase-0-ai-tools/              — Claude Code, AI Operating System, automação com IA
-  fase-1-devsecops-foundations/ — Linux, Redes, Python, AWS, Segurança base (2026–2027)
+  fase-1-foundations/            — Ferramentas de IA, Linux, Redes, Python — fundações comuns (2026–2027)
+    00_ai-tools/                 — Claude Code, AI OS, Knowledge Wiki
     01_linux-rhcsa/              — RHCSA EX200
     02_redes-ccna/               — CCNA 200-301
-    03_python/                   — Python para automação
-    04_aws-ccp/                  — AWS Cloud Practitioner
-    05_github-foundations/       — GitHub Foundations GH-900
-    06_seguranca-nse/            — Fortinet NSE 1+2+3
-  fase-2-devsecops-fundamentals/ — Docker, Kubernetes, Terraform, Ansible (2027)
+    03_python/                   — Python para automação (PCAP)
+  fase-2-devsecops-fundamentals/ — AWS, GitHub, NSE, Docker, Kubernetes, Terraform, Ansible (2027)
+    00_devsecops-foundations/    — AWS CCP, GitHub Foundations, NSE 1+2+3 (trazidos da Fase 1)
   fase-3-devsecops-core/         — OpenShift, Vault, OWASP, Observabilidade (2027–2028)
-  fase-4-devsecops-pro-security/ — AWS Pro/Security, CKS, OpenShift ACS (2028)
+  fase-4-devsecops-pro-security/ — AWS Pro/Security, CKS, OpenShift ACS, CEH (2028)
   fase-5-advanced-ai-applications/ — AI/ML aplicado a DevSecOps (2029+)
 ```
 
@@ -39,11 +37,11 @@ portfolio/
 
 | Fase | Certificações |
 |------|--------------|
-| Fase 1 | RHCSA · CCNA · NSE 1+2+3 · AWS CCP · GitHub Foundations |
-| Fase 2 | CKA · Terraform Associate · RHCE · EX188 · AWS SysOps · GitHub Actions |
-| Fase 3 | EX280 · EX374 · EX415 · Vault · NSE4 · Dynatrace · Elastic · Grafana · AWS Dev. |
-| Fase 4 | AWS DevOps Pro · AWS Security · CKS · EX430 · PCNSA |
-| Fase 5 | EX267 · AWS AI/ML · GCP Pro DevOps · Databricks · GitHub Copilot |
+| Fase 1 | RHCSA · CCNA · PCAP |
+| Fase 2 | AWS CCP · GitHub Foundations · NSE 1+2+3 · CKA · Terraform Associate · RHCE · EX188 · AWS SysOps · GitHub Actions |
+| Fase 3 | EX280 · EX374 · EX415 · Vault · NSE4 · Dynatrace · Elastic · Grafana · AWS Dev. · GitHub Advanced Security · DevSecOps Foundation |
+| Fase 4 | AWS DevOps Pro · AWS Security · CKS · EX430 · PCNSA · CEH |
+| Fase 5 | EX267 · AWS AI/ML · GCP Pro DevOps · Databricks · GitHub Copilot · Nvidia DLI |
 
 ---
 
